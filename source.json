@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.15",
+          "buildVersion": "20",
+          "date": "2026-12-20",
+          "localizedDescription": "Beim Zurückwischen folgt die Seite direkt deinem Finger. Halte auf halber Strecke an, um beide Ansichten gleichzeitig zu sehen.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.15.ipa",
+          "size": 104680,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.14",
           "buildVersion": "19",
           "date": "2026-12-20",
@@ -121,11 +130,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.14",
+      "version": "1.4.15",
       "versionDate": "2026-12-20",
-      "versionDescription": "Nach rechts wischen führt zurück. Im Reader bleibt die Geste ausgeschaltet.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.14.ipa",
-      "size": 102535,
+      "versionDescription": "Beim Zurückwischen folgt die Seite direkt deinem Finger. Halte auf halber Strecke an, um beide Ansichten gleichzeitig zu sehen.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.15.ipa",
+      "size": 104680,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
