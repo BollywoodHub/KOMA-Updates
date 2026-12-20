@@ -1,0 +1,37 @@
+{
+  "name": "KOMA Updates",
+  "identifier": "de.koma.reader.nightleaf.source",
+  "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/icon.png",
+  "apps": [
+    {
+      "name": "KOMA",
+      "bundleIdentifier": "de.koma.reader.nightleaf",
+      "developerName": "BollywoodHub",
+      "localizedDescription": "Manhwa-Reader mit Favoriten, Verlauf und Lesefortschritt.",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/icon.png",
+      "tintColor": "B9F363",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "7",
+          "date": "2026-12-20",
+          "localizedDescription": "Kapiteltitel und Zurück-Taste blenden gemeinsam mit dem Lesefortschritt über 0,5 Sekunden ein und aus.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.2.ipa",
+          "size": 80157,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.4.2",
+      "versionDate": "2026-12-20",
+      "versionDescription": "Kapiteltitel und Zurück-Taste blenden gemeinsam mit dem Lesefortschritt über 0,5 Sekunden ein und aus.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.2.ipa",
+      "size": 80157,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
