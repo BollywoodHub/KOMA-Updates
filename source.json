@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.17",
+          "buildVersion": "22",
+          "date": "2026-12-20",
+          "localizedDescription": "Der Pfeil oben rechts in der Titelansicht dreht sich beim Laden der Kapitel. Erneutes Tippen unterbricht den Abruf nicht.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.17.ipa",
+          "size": 106669,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.16",
           "buildVersion": "21",
           "date": "2026-12-20",
@@ -139,11 +148,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.16",
+      "version": "1.4.17",
       "versionDate": "2026-12-20",
-      "versionDescription": "Beim Zurückwischen bleibt die vorherige Ansicht erhalten. Listen und Cover werden während der Geste nicht neu aufgebaut.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.16.ipa",
-      "size": 105706,
+      "versionDescription": "Der Pfeil oben rechts in der Titelansicht dreht sich beim Laden der Kapitel. Erneutes Tippen unterbricht den Abruf nicht.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.17.ipa",
+      "size": 106669,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
