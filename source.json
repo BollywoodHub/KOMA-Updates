@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.19",
+          "buildVersion": "24",
+          "date": "2026-12-20",
+          "localizedDescription": "Bewertungssterne und Punktzahlen bleiben unabhängig von der Akzentfarbe goldgelb.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.19.ipa",
+          "size": 107463,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.18",
           "buildVersion": "23",
           "date": "2026-12-20",
@@ -157,11 +166,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.18",
+      "version": "1.4.19",
       "versionDate": "2026-12-20",
-      "versionDescription": "In Entdecken und der Titelansicht dreht sich das neue Aktualisieren-Symbol nur nach einem Tipp. Schnellere Drehung mit sanftem Auslaufen.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.18.ipa",
-      "size": 107492,
+      "versionDescription": "Bewertungssterne und Punktzahlen bleiben unabhängig von der Akzentfarbe goldgelb.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.19.ipa",
+      "size": 107463,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
