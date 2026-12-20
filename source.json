@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.4",
+          "buildVersion": "29",
+          "date": "2026-12-20",
+          "localizedDescription": "Beim Wechsel zu „Entdecken“ bleibt die unveränderte Startseite samt Cover-Reihen und Scrollpositionen erhalten. „Weiterlesen“ bereitet nur noch den letzten Titel auf.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.4.ipa",
+          "size": 114089,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.3",
           "buildVersion": "28",
           "date": "2026-12-20",
@@ -202,11 +211,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.3",
+      "version": "1.5.4",
       "versionDate": "2026-12-20",
-      "versionDescription": "Beim Wechsel zwischen Reitern wird das gewählte Symbol kurz kleiner und federt dann zurück. Der Effekt ist jetzt direkt im Bild animiert.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.3.ipa",
-      "size": 113605,
+      "versionDescription": "Beim Wechsel zu „Entdecken“ bleibt die unveränderte Startseite samt Cover-Reihen und Scrollpositionen erhalten. „Weiterlesen“ bereitet nur noch den letzten Titel auf.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.4.ipa",
+      "size": 114089,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
