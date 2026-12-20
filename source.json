@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "26",
+          "date": "2026-12-20",
+          "localizedDescription": "Die Reiter nutzen wieder die iOS-Standardnavigation, um Abstürze beim Wechsel zu vermeiden. Das Logo öffnet sich langsamer und die Titel erscheinen erst beim Ausblenden.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.1.ipa",
+          "size": 111485,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5",
           "buildVersion": "25",
           "date": "2026-12-20",
@@ -175,11 +184,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5",
+      "version": "1.5.1",
       "versionDate": "2026-12-20",
-      "versionDescription": "Das KOMA-Logo klappt beim Start auf. Die Aktualisierungspfeile drehen sich nach einem Tipp schneller. Herz, Tabwechsel und Fortschrittsbalken sind animiert. Bewertungen bleiben goldgelb. Unterstützt „Bewegung reduzieren“.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.ipa",
-      "size": 112644,
+      "versionDescription": "Die Reiter nutzen wieder die iOS-Standardnavigation, um Abstürze beim Wechsel zu vermeiden. Das Logo öffnet sich langsamer und die Titel erscheinen erst beim Ausblenden.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.1.ipa",
+      "size": 111485,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
