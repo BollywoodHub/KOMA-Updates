@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.9",
+          "buildVersion": "14",
+          "date": "2026-12-20",
+          "localizedDescription": "In „Entdecken“ erscheint die obere Leiste erst wieder, wenn du ganz nach oben gescrollt hast.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.9.ipa",
+          "size": 97125,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.8",
           "buildVersion": "13",
           "date": "2026-12-20",
@@ -67,11 +76,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.8",
+      "version": "1.4.9",
       "versionDate": "2026-12-20",
-      "versionDescription": "Die obere Leiste in Entdecken erscheint beim Zurückscrollen wieder und bleibt am Listenanfang sichtbar.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.8.ipa",
-      "size": 97316,
+      "versionDescription": "In „Entdecken“ erscheint die obere Leiste erst wieder, wenn du ganz nach oben gescrollt hast.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.9.ipa",
+      "size": 97125,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
