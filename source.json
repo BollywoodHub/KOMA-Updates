@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.4",
+          "buildVersion": "9",
+          "date": "2026-12-20",
+          "localizedDescription": "Ein Ladekreis erscheint direkt im angetippten Button. Das Kapitel blendet nach dem Laden sanft über 0,5 Sekunden ein. Die Taste „Laden abbrechen“ entfällt.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.4.ipa",
+          "size": 83595,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.3",
           "buildVersion": "8",
           "date": "2026-12-20",
@@ -31,11 +40,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.3",
+      "version": "1.4.4",
       "versionDate": "2026-12-20",
-      "versionDescription": "Beim Öffnen eines Kapitels bleibt die bisherige Ansicht sichtbar, bis das erste benötigte Bild geladen ist. Bei längeren Wartezeiten kannst du den Ladevorgang abbrechen.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.3.ipa",
-      "size": 81969,
+      "versionDescription": "Ein Ladekreis erscheint direkt im angetippten Button. Das Kapitel blendet nach dem Laden sanft über 0,5 Sekunden ein. Die Taste „Laden abbrechen“ entfällt.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.4.ipa",
+      "size": 83595,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
