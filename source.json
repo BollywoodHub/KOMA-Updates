@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.11",
+          "buildVersion": "16",
+          "date": "2026-12-20",
+          "localizedDescription": "Die obere Leiste in Entdecken scrollt direkt mit dem Inhalt und ist ganz oben wieder vollständig sichtbar.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.11.ipa",
+          "size": 101620,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.10",
           "buildVersion": "15",
           "date": "2026-12-20",
@@ -85,11 +94,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.10",
+      "version": "1.4.11",
       "versionDate": "2026-12-20",
-      "versionDescription": "Unter Entdecken → Zahnrad kannst du die Akzentfarbe mit einem Regler frei wählen. Tippe auf die Vorschau für die Feineinstellung. Die Farbe gilt auch im Reader und bleibt gespeichert.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.10.ipa",
-      "size": 101264,
+      "versionDescription": "Die obere Leiste in Entdecken scrollt direkt mit dem Inhalt und ist ganz oben wieder vollständig sichtbar.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.11.ipa",
+      "size": 101620,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
