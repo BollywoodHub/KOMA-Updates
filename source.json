@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.13",
+          "buildVersion": "18",
+          "date": "2026-12-20",
+          "localizedDescription": "Auf dem Cover, der Beschreibung oder der Kapitelliste nach links wischen, um zurückzugehen. Im Reader ist die Geste entfernt.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.13.ipa",
+          "size": 102545,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.12",
           "buildVersion": "17",
           "date": "2026-12-20",
@@ -103,11 +112,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.12",
+      "version": "1.4.13",
       "versionDate": "2026-12-20",
-      "versionDescription": "Nach links wischen führt eine Ansicht zurück, auch im Reader. Horizontale Listen und Farbregler bleiben bedienbar.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.12.ipa",
-      "size": 102946,
+      "versionDescription": "Auf dem Cover, der Beschreibung oder der Kapitelliste nach links wischen, um zurückzugehen. Im Reader ist die Geste entfernt.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.13.ipa",
+      "size": 102545,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
