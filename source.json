@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.6",
+          "buildVersion": "31",
+          "date": "2026-12-20",
+          "localizedDescription": "Beim Ziehen bleibt das Bild sichtbar, bis die neue Seite bereit ist. KOMA lädt in Wischrichtung voraus und blättert am Rand rund 21 % schneller.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.6.ipa",
+          "size": 119492,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.5",
           "buildVersion": "30",
           "date": "2026-12-20",
@@ -220,11 +229,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.5",
+      "version": "1.5.6",
       "versionDate": "2026-12-20",
-      "versionDescription": "Das geöffnete Kapitel lädt im Hintergrund vor. Ziehe über die schärferen Vorschaubilder, um direkt durch die Seiten zu blättern. Halte den Finger am linken oder rechten Rand, um automatisch weiterzublättern. Loslassen stoppt sofort.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.5.ipa",
-      "size": 118619,
+      "versionDescription": "Beim Ziehen bleibt das Bild sichtbar, bis die neue Seite bereit ist. KOMA lädt in Wischrichtung voraus und blättert am Rand rund 21 % schneller.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.6.ipa",
+      "size": 119492,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
