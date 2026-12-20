@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.16",
+          "buildVersion": "21",
+          "date": "2026-12-20",
+          "localizedDescription": "Beim Zurückwischen bleibt die vorherige Ansicht erhalten. Listen und Cover werden während der Geste nicht neu aufgebaut.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.16.ipa",
+          "size": 105706,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.15",
           "buildVersion": "20",
           "date": "2026-12-20",
@@ -130,11 +139,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.15",
+      "version": "1.4.16",
       "versionDate": "2026-12-20",
-      "versionDescription": "Beim Zurückwischen folgt die Seite direkt deinem Finger. Halte auf halber Strecke an, um beide Ansichten gleichzeitig zu sehen.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.15.ipa",
-      "size": 104680,
+      "versionDescription": "Beim Zurückwischen bleibt die vorherige Ansicht erhalten. Listen und Cover werden während der Geste nicht neu aufgebaut.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.16.ipa",
+      "size": 105706,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
