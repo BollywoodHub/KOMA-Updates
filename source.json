@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.8",
+          "buildVersion": "13",
+          "date": "2026-12-20",
+          "localizedDescription": "Die obere Leiste in Entdecken erscheint beim Zurückscrollen wieder und bleibt am Listenanfang sichtbar.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.8.ipa",
+          "size": 97316,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.7",
           "buildVersion": "12",
           "date": "2026-12-20",
@@ -58,11 +67,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.7",
+      "version": "1.4.8",
       "versionDate": "2026-12-20",
-      "versionDescription": "Der Katalog lädt beim Öffnen von Entdecken automatisch. Die Regeln findest du unter dem Zahnrad in den Einstellungen. Beim Scrollen nach unten verschwindet die obere Leiste, beim Hochscrollen erscheint sie wieder.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.7.ipa",
-      "size": 96870,
+      "versionDescription": "Die obere Leiste in Entdecken erscheint beim Zurückscrollen wieder und bleibt am Listenanfang sichtbar.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.8.ipa",
+      "size": 97316,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
