@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.2",
+          "buildVersion": "27",
+          "date": "2026-12-20",
+          "localizedDescription": "Beim Reiterwechsel hebt sich das gewählte Symbol kurz an. Schnelle Wechsel beenden den vorherigen Effekt. Bei „Bewegung reduzieren“ bleiben die Symbole ruhig.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.2.ipa",
+          "size": 112804,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.1",
           "buildVersion": "26",
           "date": "2026-12-20",
@@ -184,11 +193,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.1",
+      "version": "1.5.2",
       "versionDate": "2026-12-20",
-      "versionDescription": "Die Reiter nutzen wieder die iOS-Standardnavigation, um Abstürze beim Wechsel zu vermeiden. Das Logo öffnet sich langsamer und die Titel erscheinen erst beim Ausblenden.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.1.ipa",
-      "size": 111485,
+      "versionDescription": "Beim Reiterwechsel hebt sich das gewählte Symbol kurz an. Schnelle Wechsel beenden den vorherigen Effekt. Bei „Bewegung reduzieren“ bleiben die Symbole ruhig.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.2.ipa",
+      "size": 112804,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
