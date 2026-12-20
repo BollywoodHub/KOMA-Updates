@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.4.5",
+          "buildVersion": "10",
+          "date": "2026-12-20",
+          "localizedDescription": "Featured und Weitere Titel auf der Startseite. Großes Cover, das beim Scrollen kleiner wird, aufklappbare Beschreibungen und stille Aktualisierung. Reader mit schwebenden Tasten, Pfeilen und Seitenvorschau.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.5.ipa",
+          "size": 96486,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.4",
           "buildVersion": "9",
           "date": "2026-12-20",
@@ -40,11 +49,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.4.4",
+      "version": "1.4.5",
       "versionDate": "2026-12-20",
-      "versionDescription": "Ein Ladekreis erscheint direkt im angetippten Button. Das Kapitel blendet nach dem Laden sanft über 0,5 Sekunden ein. Die Taste „Laden abbrechen“ entfällt.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.4.ipa",
-      "size": 83595,
+      "versionDescription": "Featured und Weitere Titel auf der Startseite. Großes Cover, das beim Scrollen kleiner wird, aufklappbare Beschreibungen und stille Aktualisierung. Reader mit schwebenden Tasten, Pfeilen und Seitenvorschau.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.4.5.ipa",
+      "size": 96486,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
