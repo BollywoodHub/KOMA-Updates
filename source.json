@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.7",
+          "buildVersion": "32",
+          "date": "2026-12-21",
+          "localizedDescription": "Am Kapitelende weiterziehen, bis der Ring rot ist. Halten, bis Weiß den Ring füllt, um das nächste Kapitel zu öffnen. KOMA bereitet den Wechsel auf den letzten drei Seiten vor.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.7.ipa",
+          "size": 122602,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.6",
           "buildVersion": "31",
           "date": "2026-12-20",
@@ -229,11 +238,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.6",
-      "versionDate": "2026-12-20",
-      "versionDescription": "Beim Ziehen bleibt das Bild sichtbar, bis die neue Seite bereit ist. KOMA lädt in Wischrichtung voraus und blättert am Rand rund 21 % schneller.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.6.ipa",
-      "size": 119492,
+      "version": "1.5.7",
+      "versionDate": "2026-12-21",
+      "versionDescription": "Am Kapitelende weiterziehen, bis der Ring rot ist. Halten, bis Weiß den Ring füllt, um das nächste Kapitel zu öffnen. KOMA bereitet den Wechsel auf den letzten drei Seiten vor.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.7.ipa",
+      "size": 122602,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
