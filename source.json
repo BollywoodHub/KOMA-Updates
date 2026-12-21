@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.8",
+          "buildVersion": "33",
+          "date": "2026-12-21",
+          "localizedDescription": "Der Ring am Kapitelende übernimmt deine Akzentfarbe. Beim Halten füllt er sich weiterhin weiß.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.8.ipa",
+          "size": 122632,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.7",
           "buildVersion": "32",
           "date": "2026-12-21",
@@ -238,11 +247,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.7",
+      "version": "1.5.8",
       "versionDate": "2026-12-21",
-      "versionDescription": "Am Kapitelende weiterziehen, bis der Ring rot ist. Halten, bis Weiß den Ring füllt, um das nächste Kapitel zu öffnen. KOMA bereitet den Wechsel auf den letzten drei Seiten vor.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.7.ipa",
-      "size": 122602,
+      "versionDescription": "Der Ring am Kapitelende übernimmt deine Akzentfarbe. Beim Halten füllt er sich weiterhin weiß.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.8.ipa",
+      "size": 122632,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
