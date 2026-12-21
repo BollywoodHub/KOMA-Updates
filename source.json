@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "41",
+          "date": "2026-12-21",
+          "localizedDescription": "Lesestatus direkt antippen oder mit dem goldenen Downloadsymbol zur Offline-Ansicht wechseln. Einzelne Kapitel, die nächsten zehn oder alle laden. Downloads, Speicherverwaltung, Lesestatistik, OLED, Haptik und optionale Kapitelhinweise in den Einstellungen. Downloads pausieren im Hintergrund und bleiben bis zum manuellen Löschen erhalten.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.ipa",
+          "size": 158400,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.15",
           "buildVersion": "40",
           "date": "2026-12-21",
@@ -310,11 +319,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.15",
+      "version": "1.6",
       "versionDate": "2026-12-21",
-      "versionDescription": "Bei neuen Titeln ohne Lesestand lädt Kapitel 1 parallel zur Titelseite vor. KOMA gleicht den Einstieg mit der Kapitelliste ab und reduziert doppelte Bildabrufe.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.15.ipa",
-      "size": 130850,
+      "versionDescription": "Lesestatus direkt antippen oder mit dem goldenen Downloadsymbol zur Offline-Ansicht wechseln. Einzelne Kapitel, die nächsten zehn oder alle laden. Downloads, Speicherverwaltung, Lesestatistik, OLED, Haptik und optionale Kapitelhinweise in den Einstellungen. Downloads pausieren im Hintergrund und bleiben bis zum manuellen Löschen erhalten.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.ipa",
+      "size": 158400,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
