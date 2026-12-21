@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.6.5",
+          "buildVersion": "46",
+          "date": "2026-12-22",
+          "localizedDescription": "Im Reader mit zwei Fingern bis 4× vergrößern und frei verschieben. Doppeltippen wechselt zwischen 2× und Seitenbreite. Die Leisten bleiben gleich groß. Für den Kapitelwechsel per Ziehen zuerst zur Seitenbreite zurückkehren.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.5.ipa",
+          "size": 159214,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.4",
           "buildVersion": "45",
           "date": "2026-12-21",
@@ -355,11 +364,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.4",
-      "versionDate": "2026-12-21",
-      "versionDescription": "Das App-Symbol auf dem Home-Bildschirm und in SideStore ist jetzt weiß und goldgelb wie das Startlogo.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.4.ipa",
-      "size": 158237,
+      "version": "1.6.5",
+      "versionDate": "2026-12-22",
+      "versionDescription": "Im Reader mit zwei Fingern bis 4× vergrößern und frei verschieben. Doppeltippen wechselt zwischen 2× und Seitenbreite. Die Leisten bleiben gleich groß. Für den Kapitelwechsel per Ziehen zuerst zur Seitenbreite zurückkehren.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.5.ipa",
+      "size": 159214,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
