@@ -2,16 +2,25 @@
   "name": "KOMA Updates",
   "identifier": "de.koma.reader.nightleaf.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/icon-gold.png",
   "apps": [
     {
       "name": "KOMA",
       "bundleIdentifier": "de.koma.reader.nightleaf",
       "developerName": "BollywoodHub",
       "localizedDescription": "Manhwa-Reader mit Favoriten, Verlauf und Lesefortschritt.",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/icon.png",
-      "tintColor": "B9F363",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/icon-gold.png",
+      "tintColor": "FFDC76",
       "versions": [
+        {
+          "version": "1.6.4",
+          "buildVersion": "45",
+          "date": "2026-12-21",
+          "localizedDescription": "Das App-Symbol auf dem Home-Bildschirm und in SideStore ist jetzt weiß und goldgelb wie das Startlogo.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.4.ipa",
+          "size": 158237,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.6.3",
           "buildVersion": "44",
@@ -346,11 +355,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.3",
+      "version": "1.6.4",
       "versionDate": "2026-12-21",
-      "versionDescription": "Die fünf Symbole in der unteren Leiste werden beim Antippen nur noch leicht kleiner und kehren ohne Nachfedern zur Normalgröße zurück.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.3.ipa",
-      "size": 160175,
+      "versionDescription": "Das App-Symbol auf dem Home-Bildschirm und in SideStore ist jetzt weiß und goldgelb wie das Startlogo.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.4.ipa",
+      "size": 158237,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
