@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.11",
+          "buildVersion": "36",
+          "date": "2026-12-21",
+          "localizedDescription": "KOMA erkennt geänderte Asura-Kennungen und sucht nach einer Weiterleitung den passenden Kapitellink erneut.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.11.ipa",
+          "size": 124307,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.10",
           "buildVersion": "35",
           "date": "2026-12-21",
@@ -265,11 +274,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.10",
+      "version": "1.5.11",
       "versionDate": "2026-12-21",
-      "versionDescription": "Der Kapitelring erscheint am Startpunkt deiner Wischgeste. Er ist etwas dicker und wechselt bei 98 % weich zu Weiß.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.10.ipa",
-      "size": 123306,
+      "versionDescription": "KOMA erkennt geänderte Asura-Kennungen und sucht nach einer Weiterleitung den passenden Kapitellink erneut.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.11.ipa",
+      "size": 124307,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
