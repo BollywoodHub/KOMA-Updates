@@ -13,6 +13,15 @@
       "tintColor": "B9F363",
       "versions": [
         {
+          "version": "1.5.13",
+          "buildVersion": "38",
+          "date": "2026-12-21",
+          "localizedDescription": "KOMA lädt die Einstiegsseite parallel zur Prüfung der Seitenliste und bereitet Weiterlesen und Folgekapitel früher vor.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.13.ipa",
+          "size": 127326,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.12",
           "buildVersion": "37",
           "date": "2026-12-21",
@@ -283,11 +292,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.12",
+      "version": "1.5.13",
       "versionDate": "2026-12-21",
-      "versionDescription": "Das Ladesymbol bleibt bis zum Ende der Überblendung in den Reader aktiv, auch wenn KOMA die Kapitelliste zwischendurch aktualisiert.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.12.ipa",
-      "size": 125639,
+      "versionDescription": "KOMA lädt die Einstiegsseite parallel zur Prüfung der Seitenliste und bereitet Weiterlesen und Folgekapitel früher vor.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.5.13.ipa",
+      "size": 127326,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
