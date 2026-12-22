@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.6.6",
+          "buildVersion": "47",
+          "date": "2026-12-22",
+          "localizedDescription": "Downloads zeigt zuerst Cover, Titel und Anzahl der gespeicherten Kapitel. Tippe auf das Cover für die Offline-Kapitel dieses Titels mit deinem Lesestand. Fehlende Cover werden bei erlaubter Verbindung nachgeladen.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.6.ipa",
+          "size": 165482,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.5",
           "buildVersion": "46",
           "date": "2026-12-22",
@@ -364,11 +373,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.5",
+      "version": "1.6.6",
       "versionDate": "2026-12-22",
-      "versionDescription": "Im Reader mit zwei Fingern bis 4× vergrößern und frei verschieben. Doppeltippen wechselt zwischen 2× und Seitenbreite. Die Leisten bleiben gleich groß. Für den Kapitelwechsel per Ziehen zuerst zur Seitenbreite zurückkehren.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.5.ipa",
-      "size": 159214,
+      "versionDescription": "Downloads zeigt zuerst Cover, Titel und Anzahl der gespeicherten Kapitel. Tippe auf das Cover für die Offline-Kapitel dieses Titels mit deinem Lesestand. Fehlende Cover werden bei erlaubter Verbindung nachgeladen.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.6.ipa",
+      "size": 165482,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
