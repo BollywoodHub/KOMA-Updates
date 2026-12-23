@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.6.14",
+          "buildVersion": "55",
+          "date": "2026-12-23",
+          "localizedDescription": "Am Kapitelanfang nach unten ziehen und halten, um das vorherige Kapitel zu öffnen. In den Optionen lässt sich für die zweite Ringfüllung ein animierter RGB-Farbverlauf einstellen. Ein Tipp blendet die Lesehelligkeit zusammen mit den übrigen Bedienelementen ein und aus. Die Abdunklung bleibt gespeichert.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.14.ipa",
+          "size": 182407,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.13",
           "buildVersion": "54",
           "date": "2026-12-23",
@@ -436,11 +445,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.13",
+      "version": "1.6.14",
       "versionDate": "2026-12-23",
-      "versionDescription": "Weiterlesen bleibt beim höchsten erreichten Kapitel, auch wenn du ältere Kapitel erneut öffnest. KOMA führt vorhandene Lesestände wechselnder Asura-Adressen zusammen. Manuell als ungelesen markieren bleibt möglich.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.13.ipa",
-      "size": 179645,
+      "versionDescription": "Am Kapitelanfang nach unten ziehen und halten, um das vorherige Kapitel zu öffnen. In den Optionen lässt sich für die zweite Ringfüllung ein animierter RGB-Farbverlauf einstellen. Ein Tipp blendet die Lesehelligkeit zusammen mit den übrigen Bedienelementen ein und aus. Die Abdunklung bleibt gespeichert.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.14.ipa",
+      "size": 182407,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
