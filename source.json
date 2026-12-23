@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.6.10",
+          "buildVersion": "51",
+          "date": "2026-12-23",
+          "localizedDescription": "Am Kapitelende reicht ein rund 10 % kürzerer Zug. Beim Halten füllt sich der Ring bei hellen Akzentfarben schwarz, sonst weiß. Die Haltezeit bleibt bei 0,9 Sekunden.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.10.ipa",
+          "size": 173996,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.9",
           "buildVersion": "50",
           "date": "2026-12-23",
@@ -400,11 +409,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.9",
+      "version": "1.6.10",
       "versionDate": "2026-12-23",
-      "versionDescription": "In Downloads mehrere Kapitel auswählen oder alle Downloads eines Titels auf einmal löschen. Eine Bestätigung zeigt Titel und Anzahl. Lesestand und Favoriten bleiben erhalten.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.9.ipa",
-      "size": 173571,
+      "versionDescription": "Am Kapitelende reicht ein rund 10 % kürzerer Zug. Beim Halten füllt sich der Ring bei hellen Akzentfarben schwarz, sonst weiß. Die Haltezeit bleibt bei 0,9 Sekunden.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.10.ipa",
+      "size": 173996,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
