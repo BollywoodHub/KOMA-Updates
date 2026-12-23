@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.6.12",
+          "buildVersion": "53",
+          "date": "2026-12-23",
+          "localizedDescription": "Favoriten und Downloads zeigen doppelte Titel nur einmal. Die Offline-Kapitel der verschiedenen Adressen stehen gemeinsam unter einem Cover. Lesestände und Dateien bleiben erhalten.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.12.ipa",
+          "size": 178293,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.11",
           "buildVersion": "52",
           "date": "2026-12-23",
@@ -418,11 +427,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.11",
+      "version": "1.6.12",
       "versionDate": "2026-12-23",
-      "versionDescription": "Der Verlauf fasst doppelte Einträge bei wechselnden Asura-Adressen zusammen und zeigt das zuletzt gelesene Kapitel. Die gespeicherten Kapitelstände bleiben erhalten.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.11.ipa",
-      "size": 174992,
+      "versionDescription": "Favoriten und Downloads zeigen doppelte Titel nur einmal. Die Offline-Kapitel der verschiedenen Adressen stehen gemeinsam unter einem Cover. Lesestände und Dateien bleiben erhalten.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.12.ipa",
+      "size": 178293,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
