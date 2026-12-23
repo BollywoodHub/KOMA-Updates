@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.6.9",
+          "buildVersion": "50",
+          "date": "2026-12-23",
+          "localizedDescription": "In Downloads mehrere Kapitel auswählen oder alle Downloads eines Titels auf einmal löschen. Eine Bestätigung zeigt Titel und Anzahl. Lesestand und Favoriten bleiben erhalten.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.9.ipa",
+          "size": 173571,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.8",
           "buildVersion": "49",
           "date": "2026-12-23",
@@ -391,11 +400,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.8",
+      "version": "1.6.9",
       "versionDate": "2026-12-23",
-      "versionDescription": "Beim Doppeltippen zurück zur ursprünglichen Lesestelle. Bildausschnitt und Zoom bewegen sich gemeinsam, sichtbare Seiten bleiben beim Vergrößern geladen.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.8.ipa",
-      "size": 169134,
+      "versionDescription": "In Downloads mehrere Kapitel auswählen oder alle Downloads eines Titels auf einmal löschen. Eine Bestätigung zeigt Titel und Anzahl. Lesestand und Favoriten bleiben erhalten.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.9.ipa",
+      "size": 173571,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
