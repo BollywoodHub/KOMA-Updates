@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.7",
+          "buildVersion": "57",
+          "date": "2026-12-24",
+          "localizedDescription": "Neue Quellen über den Globus auf Entdecken oder Einstellungen → Module hinzufügen. Import per HTTPS-Link, JSON-Profil oder Website mit automatischer Layout-Erkennung. Zetsu-Bildmodule werden teilweise unterstützt. Eigene Skripte werden nicht übernommen. Mit xkcd als Beispiel.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.7.ipa",
+          "size": 195571,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.6.15",
           "buildVersion": "56",
           "date": "2026-12-23",
@@ -454,11 +463,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6.15",
-      "versionDate": "2026-12-23",
-      "versionDescription": "Die Helligkeit regelst du über eine schmale Linie links im Reader. Nach oben wird die Seite heller, nach unten dunkler. Ein Tipp blendet die Linie gemeinsam mit den Leisten aus und ein. Neu seit 1.6.14 sind die Zurück-Geste am Kapitelanfang und der optionale RGB-Ring.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.6.15.ipa",
-      "size": 182670,
+      "version": "1.7",
+      "versionDate": "2026-12-24",
+      "versionDescription": "Neue Quellen über den Globus auf Entdecken oder Einstellungen → Module hinzufügen. Import per HTTPS-Link, JSON-Profil oder Website mit automatischer Layout-Erkennung. Zetsu-Bildmodule werden teilweise unterstützt. Eigene Skripte werden nicht übernommen. Mit xkcd als Beispiel.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.7.ipa",
+      "size": 195571,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
