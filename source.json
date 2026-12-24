@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.8.1",
+          "buildVersion": "60",
+          "date": "2026-12-24",
+          "localizedDescription": "KOMA 1.8.1 Beta · Zwei Sekunden nach dem Öffnen eines Kapitels blenden sich die Bedienelemente einmalig aus. Mit einem Tipp holst du sie zurück.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.8.1.ipa",
+          "size": 225104,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.8.0",
           "buildVersion": "59",
           "date": "2026-12-24",
@@ -481,11 +490,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.8.0",
+      "version": "1.8.1",
       "versionDate": "2026-12-24",
-      "versionDescription": "KOMA 1.8.0 Beta · Über „Link einfügen“ kannst du Websites, Serien, Kapitel und Module importieren. Tippe auf „Erkennen“, um die Quelle vor dem Speichern zu prüfen. Bei einer Neuinstallation wählst du deine erste Quelle selbst aus.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.8.0.ipa",
-      "size": 224629,
+      "versionDescription": "KOMA 1.8.1 Beta · Zwei Sekunden nach dem Öffnen eines Kapitels blenden sich die Bedienelemente einmalig aus. Mit einem Tipp holst du sie zurück.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.8.1.ipa",
+      "size": 225104,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
