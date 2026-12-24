@@ -13,6 +13,15 @@
       "tintColor": "FFDC76",
       "versions": [
         {
+          "version": "1.7.1",
+          "buildVersion": "58",
+          "date": "2026-12-24",
+          "localizedDescription": "KOMA 1.7.1 Beta · Tippe unter Entdecken auf den Globus und wähle im Manager deine Quelle. Startseite, Suche und Weiterlesen wechseln mit. Halte ein Modul gedrückt oder wische nach links für weitere Optionen. Vorhandene MangaPill-Profile bekommen die neue Cover-Erkennung und die Quellensuche automatisch.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.7.1.ipa",
+          "size": 216652,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.7",
           "buildVersion": "57",
           "date": "2026-12-24",
@@ -463,11 +472,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.7",
+      "version": "1.7.1",
       "versionDate": "2026-12-24",
-      "versionDescription": "Neue Quellen über den Globus auf Entdecken oder Einstellungen → Module hinzufügen. Import per HTTPS-Link, JSON-Profil oder Website mit automatischer Layout-Erkennung. Zetsu-Bildmodule werden teilweise unterstützt. Eigene Skripte werden nicht übernommen. Mit xkcd als Beispiel.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.7.ipa",
-      "size": 195571,
+      "versionDescription": "KOMA 1.7.1 Beta · Tippe unter Entdecken auf den Globus und wähle im Manager deine Quelle. Startseite, Suche und Weiterlesen wechseln mit. Halte ein Modul gedrückt oder wische nach links für weitere Optionen. Vorhandene MangaPill-Profile bekommen die neue Cover-Erkennung und die Quellensuche automatisch.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/KOMA-Updates/main/Koma-1.7.1.ipa",
+      "size": 216652,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
